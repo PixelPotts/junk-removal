@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phoenix Junk Removal | Fast, Affordable Hauling</title>
+  <meta name="description" content="Fast junk removal in Phoenix, AZ. Furniture, appliances, yard waste, construction debris. Same-day service. Free on-site estimates.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #1a1a1a; line-height: 1.6; }
+    .header { background: #2d6a4f; color: white; padding: 12px 0; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+    .header-inner { max-width: 1100px; margin: 0 auto; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 1.3rem; font-weight: 700; }
+    .logo span { color: #95d5b2; }
+    .header-phone { background: #f77f00; color: white; padding: 10px 24px; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 1.05rem; }
+    .header-phone:hover { background: #e06d00; }
+    .hero { background: linear-gradient(135deg, #2d6a4f 0%, #40916c 100%); color: white; padding: 60px 20px 70px; text-align: center; }
+    .hero h1 { font-size: 2.4rem; font-weight: 800; max-width: 700px; margin: 0 auto 16px; line-height: 1.2; }
+    .hero h1 span { color: #95d5b2; }
+    .hero p { font-size: 1.15rem; opacity: 0.9; max-width: 550px; margin: 0 auto 32px; }
+    .cta-btn { display: inline-block; background: #f77f00; color: white; padding: 16px 40px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 1.15rem; box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
+    .cta-btn:hover { background: #e06d00; transform: translateY(-2px); }
+    .hero-badges { margin-top: 24px; display: flex; justify-content: center; gap: 24px; font-size: 0.9rem; opacity: 0.85; }
+    .hero-badges div { display: flex; align-items: center; gap: 6px; }
+    .trust-bar { background: #f0f7f4; padding: 20px; text-align: center; border-bottom: 1px solid #c8e6d5; }
+    .trust-bar-inner { max-width: 800px; margin: 0 auto; display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; }
+    .trust-item { font-size: 0.95rem; color: #2d6a4f; font-weight: 600; }
+    .services { max-width: 1100px; margin: 0 auto; padding: 60px 20px; }
+    .services h2 { text-align: center; font-size: 1.8rem; margin-bottom: 40px; color: #2d6a4f; }
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+    .service-card { border: 1px solid #d4e8dc; border-radius: 10px; padding: 28px; }
+    .service-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
+    .service-card h3 { font-size: 1.15rem; color: #2d6a4f; margin-bottom: 10px; }
+    .service-card p { color: #555; font-size: 0.95rem; }
+    .service-icon { font-size: 2rem; margin-bottom: 12px; }
+    .how-it-works { background: #f7faf8; padding: 60px 20px; }
+    .how-inner { max-width: 900px; margin: 0 auto; }
+    .how-it-works h2 { text-align: center; font-size: 1.8rem; margin-bottom: 40px; color: #2d6a4f; }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 28px; }
+    .step { text-align: center; }
+    .step-num { width: 50px; height: 50px; background: #2d6a4f; color: white; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.3rem; margin-bottom: 12px; }
+    .step h4 { color: #2d6a4f; margin-bottom: 8px; }
+    .step p { color: #555; font-size: 0.9rem; }
+    .cta-section { background: linear-gradient(135deg, #2d6a4f, #40916c); color: white; text-align: center; padding: 50px 20px; }
+    .cta-section h2 { font-size: 1.8rem; margin-bottom: 12px; }
+    .cta-section p { opacity: 0.9; margin-bottom: 28px; font-size: 1.05rem; }
+    .form-section { max-width: 600px; margin: 0 auto; padding: 60px 20px; }
+    .form-section h2 { text-align: center; font-size: 1.8rem; margin-bottom: 8px; color: #2d6a4f; }
+    .form-section .subtitle { text-align: center; color: #666; margin-bottom: 32px; }
+    .form-group { margin-bottom: 18px; }
+    .form-group label { display: block; font-weight: 600; margin-bottom: 6px; color: #333; font-size: 0.9rem; }
+    .form-group input, .form-group textarea, .form-group select { width: 100%; padding: 12px 14px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem; font-family: inherit; }
+    .form-group input:focus, .form-group textarea:focus, .form-group select:focus { outline: none; border-color: #40916c; box-shadow: 0 0 0 3px rgba(64,145,108,0.15); }
+    .form-group textarea { resize: vertical; min-height: 80px; }
+    .form-submit { width: 100%; padding: 16px; background: #f77f00; color: white; border: none; border-radius: 8px; font-size: 1.1rem; font-weight: 700; cursor: pointer; margin-top: 8px; }
+    .form-submit:hover { background: #e06d00; }
+    .footer { background: #111; color: #888; text-align: center; padding: 30px 20px; font-size: 0.85rem; }
+    .footer a { color: #95d5b2; text-decoration: none; }
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.7rem; }
+      .hero-badges { flex-direction: column; gap: 10px; }
+      .header-inner { flex-direction: column; gap: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">Phoenix <span>Junk</span> Haulers</div>
+      <a href="tel:+16025551234" class="header-phone">&#9742; (602) 555-1234</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Junk Gone. <span>Same Day.</span></h1>
+    <p>Fast, affordable junk removal in Phoenix. Furniture, appliances, yard waste, construction debris. We load, haul, and donate what we can.</p>
+    <a href="#quote" class="cta-btn">Get a Free On-Site Estimate</a>
+    <div class="hero-badges">
+      <div>&#10003; Same-Day Service</div>
+      <div>&#10003; We Do the Heavy Lifting</div>
+      <div>&#10003; Eco-Friendly Disposal</div>
+    </div>
+  </section>
+
+  <div class="trust-bar">
+    <div class="trust-bar-inner">
+      <div class="trust-item">&#9733; 5.0 Google Rating</div>
+      <div class="trust-item">&#128666; 3/4 Ton Truck Fleet</div>
+      <div class="trust-item">&#9851; We Recycle &amp; Donate</div>
+      <div class="trust-item">&#128170; 1,200+ Loads Hauled</div>
+    </div>
+  </div>
+
+  <section class="services">
+    <h2>What We Haul</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">&#128715;</div>
+        <h3>Furniture Removal</h3>
+        <p>Couches, mattresses, tables, dressers, desks — we haul it all. No need to drag it to the curb. We do the heavy lifting.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">&#128736;</div>
+        <h3>Appliance Hauling</h3>
+        <p>Refrigerators, washers, dryers, water heaters, dishwashers. Proper disposal and recycling of all appliances.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">&#127793;</div>
+        <h3>Yard Waste Removal</h3>
+        <p>Tree trimmings, brush, palm fronds, dirt, rocks, and landscape debris. Clean up after your yard project.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">&#127959;</div>
+        <h3>Construction Debris</h3>
+        <p>Drywall, lumber, concrete, tile, and renovation waste. Perfect for remodels, tearouts, and contractor cleanups.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">&#127968;</div>
+        <h3>Estate &amp; Garage Cleanouts</h3>
+        <p>Full cleanout services for estates, garages, storage units, and foreclosures. We sort, haul, and donate usable items.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">&#127970;</div>
+        <h3>Commercial Junk Removal</h3>
+        <p>Office furniture, equipment, warehouse cleanouts, and business debris. Minimal disruption to your operations.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="how-it-works">
+    <div class="how-inner">
+      <h2>How It Works</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h4>Call or Text</h4>
+          <p>Tell us what you need hauled. Send photos for a quick estimate or schedule a free on-site quote.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h4>We Show Up</h4>
+          <p>Our crew arrives on time with a truck. We give you a final price before we touch anything.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h4>We Load &amp; Haul</h4>
+          <p>We do all the lifting, loading, and hauling. You point, we carry. Done in minutes, not hours.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h4>Responsible Disposal</h4>
+          <p>We donate usable items, recycle what we can, and properly dispose of the rest. Eco-friendly always.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <h2>Stop Staring at That Pile of Junk</h2>
+    <p>One call. Same day. We handle the heavy lifting and disposal so you don't have to.</p>
+    <a href="#quote" class="cta-btn">Schedule Your Pickup</a>
+  </section>
+
+  <section class="form-section" id="quote">
+    <h2>Get a Free Estimate</h2>
+    <p class="subtitle">Describe what you need hauled and we'll give you a price.</p>
+    <form action="#" method="POST" onsubmit="alert('Request received! We will call you shortly.'); return false;">
+      <div class="form-group">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="John Smith" required>
+      </div>
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="(602) 555-1234" required>
+      </div>
+      <div class="form-group">
+        <label for="service">What Needs to Go?</label>
+        <select id="service" name="service">
+          <option value="furniture">Furniture</option>
+          <option value="appliances">Appliances</option>
+          <option value="yard-waste">Yard Waste</option>
+          <option value="construction">Construction Debris</option>
+          <option value="cleanout">Full Cleanout</option>
+          <option value="other">Other / Mixed Items</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="details">Describe the Items</label>
+        <textarea id="details" name="details" placeholder="E.g. Old couch, broken refrigerator, and a pile of yard trimmings..."></textarea>
+      </div>
+      <div class="form-group">
+        <label for="zip">ZIP Code</label>
+        <input type="text" id="zip" name="zip" placeholder="85001" required>
+      </div>
+      <button type="submit" class="form-submit">Get My Free Estimate</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>Phoenix Junk Haulers &mdash; Serving Phoenix, Scottsdale, Tempe, Mesa, Chandler &amp; Gilbert</p>
+    <p style="margin-top: 6px;">Licensed &amp; Insured | <a href="tel:+16025551234">(602) 555-1234</a></p>
+    <p style="margin-top: 12px;">&copy; 2026 Phoenix Junk Haulers. All rights reserved.</p>
+  </footer>
+</body>
+</html>
