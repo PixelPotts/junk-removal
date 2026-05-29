@@ -3,203 +3,610 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Phoenix Junk Removal | Fast, Affordable Hauling</title>
-  <meta name="description" content="Fast junk removal in Phoenix, AZ. Furniture, appliances, yard waste, construction debris. Same-day service. Free on-site estimates.">
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #1a1a1a; line-height: 1.6; }
-    .header { background: #2d6a4f; color: white; padding: 12px 0; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
-    .header-inner { max-width: 1100px; margin: 0 auto; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; }
-    .logo { font-size: 1.3rem; font-weight: 700; }
-    .logo span { color: #95d5b2; }
-    .header-phone { background: #f77f00; color: white; padding: 10px 24px; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 1.05rem; }
-    .header-phone:hover { background: #e06d00; }
-    .hero { background: linear-gradient(135deg, #2d6a4f 0%, #40916c 100%); color: white; padding: 60px 20px 70px; text-align: center; }
-    .hero h1 { font-size: 2.4rem; font-weight: 800; max-width: 700px; margin: 0 auto 16px; line-height: 1.2; }
-    .hero h1 span { color: #95d5b2; }
-    .hero p { font-size: 1.15rem; opacity: 0.9; max-width: 550px; margin: 0 auto 32px; }
-    .cta-btn { display: inline-block; background: #f77f00; color: white; padding: 16px 40px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 1.15rem; box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
-    .cta-btn:hover { background: #e06d00; transform: translateY(-2px); }
-    .hero-badges { margin-top: 24px; display: flex; justify-content: center; gap: 24px; font-size: 0.9rem; opacity: 0.85; }
-    .hero-badges div { display: flex; align-items: center; gap: 6px; }
-    .trust-bar { background: #f0f7f4; padding: 20px; text-align: center; border-bottom: 1px solid #c8e6d5; }
-    .trust-bar-inner { max-width: 800px; margin: 0 auto; display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; }
-    .trust-item { font-size: 0.95rem; color: #2d6a4f; font-weight: 600; }
-    .services { max-width: 1100px; margin: 0 auto; padding: 60px 20px; }
-    .services h2 { text-align: center; font-size: 1.8rem; margin-bottom: 40px; color: #2d6a4f; }
-    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
-    .service-card { border: 1px solid #d4e8dc; border-radius: 10px; padding: 28px; }
-    .service-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
-    .service-card h3 { font-size: 1.15rem; color: #2d6a4f; margin-bottom: 10px; }
-    .service-card p { color: #555; font-size: 0.95rem; }
-    .service-icon { font-size: 2rem; margin-bottom: 12px; }
-    .how-it-works { background: #f7faf8; padding: 60px 20px; }
-    .how-inner { max-width: 900px; margin: 0 auto; }
-    .how-it-works h2 { text-align: center; font-size: 1.8rem; margin-bottom: 40px; color: #2d6a4f; }
-    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 28px; }
-    .step { text-align: center; }
-    .step-num { width: 50px; height: 50px; background: #2d6a4f; color: white; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.3rem; margin-bottom: 12px; }
-    .step h4 { color: #2d6a4f; margin-bottom: 8px; }
-    .step p { color: #555; font-size: 0.9rem; }
-    .cta-section { background: linear-gradient(135deg, #2d6a4f, #40916c); color: white; text-align: center; padding: 50px 20px; }
-    .cta-section h2 { font-size: 1.8rem; margin-bottom: 12px; }
-    .cta-section p { opacity: 0.9; margin-bottom: 28px; font-size: 1.05rem; }
-    .form-section { max-width: 600px; margin: 0 auto; padding: 60px 20px; }
-    .form-section h2 { text-align: center; font-size: 1.8rem; margin-bottom: 8px; color: #2d6a4f; }
-    .form-section .subtitle { text-align: center; color: #666; margin-bottom: 32px; }
-    .form-group { margin-bottom: 18px; }
-    .form-group label { display: block; font-weight: 600; margin-bottom: 6px; color: #333; font-size: 0.9rem; }
-    .form-group input, .form-group textarea, .form-group select { width: 100%; padding: 12px 14px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem; font-family: inherit; }
-    .form-group input:focus, .form-group textarea:focus, .form-group select:focus { outline: none; border-color: #40916c; box-shadow: 0 0 0 3px rgba(64,145,108,0.15); }
-    .form-group textarea { resize: vertical; min-height: 80px; }
-    .form-submit { width: 100%; padding: 16px; background: #f77f00; color: white; border: none; border-radius: 8px; font-size: 1.1rem; font-weight: 700; cursor: pointer; margin-top: 8px; }
-    .form-submit:hover { background: #e06d00; }
-    .footer { background: #111; color: #888; text-align: center; padding: 30px 20px; font-size: 0.85rem; }
-    .footer a { color: #95d5b2; text-decoration: none; }
-    @media (max-width: 600px) {
-      .hero h1 { font-size: 1.7rem; }
-      .hero-badges { flex-direction: column; gap: 10px; }
-      .header-inner { flex-direction: column; gap: 10px; }
-    }
-  </style>
+  <title>Valley Wide Junk Removal | Fast, Affordable Junk Hauling Phoenix AZ</title>
+  <meta name="description" content="Phoenix's top-rated junk removal. Same-day pickup, upfront pricing. Furniture, appliances, yard waste, construction debris. Licensed & insured. Call (602) 724-5865.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <header class="header">
-    <div class="header-inner">
-      <div class="logo">Phoenix <span>Junk</span> Haulers</div>
-      <a href="tel:+16025551234" class="header-phone">&#9742; (602) 555-1234</a>
-    </div>
-  </header>
-
-  <section class="hero">
-    <h1>Junk Gone. <span>Same Day.</span></h1>
-    <p>Fast, affordable junk removal in Phoenix. Furniture, appliances, yard waste, construction debris. We load, haul, and donate what we can.</p>
-    <a href="#quote" class="cta-btn">Get a Free On-Site Estimate</a>
-    <div class="hero-badges">
-      <div>&#10003; Same-Day Service</div>
-      <div>&#10003; We Do the Heavy Lifting</div>
-      <div>&#10003; Eco-Friendly Disposal</div>
-    </div>
-  </section>
-
-  <div class="trust-bar">
-    <div class="trust-bar-inner">
-      <div class="trust-item">&#9733; 5.0 Google Rating</div>
-      <div class="trust-item">&#128666; 3/4 Ton Truck Fleet</div>
-      <div class="trust-item">&#9851; We Recycle &amp; Donate</div>
-      <div class="trust-item">&#128170; 1,200+ Loads Hauled</div>
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-items">
+        <div class="top-bar-item"><span class="dot"></span> Same-Day &amp; Next-Day Pickup</div>
+        <div class="top-bar-item"><span class="dot"></span> Upfront, Volume-Based Pricing</div>
+        <div class="top-bar-item"><span class="dot"></span> Licensed, Insured &amp; Local</div>
+        <div class="top-bar-item"><span class="dot"></span> Eco-Friendly Disposal</div>
+      </div>
+      <a href="tel:+16027245865" class="top-bar-phone">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        (602) 724-5865
+      </a>
     </div>
   </div>
 
-  <section class="services">
-    <h2>What We Haul</h2>
-    <div class="services-grid">
-      <div class="service-card">
-        <div class="service-icon">&#128715;</div>
-        <h3>Furniture Removal</h3>
-        <p>Couches, mattresses, tables, dressers, desks — we haul it all. No need to drag it to the curb. We do the heavy lifting.</p>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+          <rect x="2" y="16" width="24" height="12" rx="3" fill="#f47920"/>
+          <rect x="4" y="11" width="10" height="5" rx="1.5" fill="#f47920" opacity="0.8"/>
+          <circle cx="9" cy="30" r="3" fill="#f47920"/>
+          <circle cx="21" cy="30" r="3" fill="#f47920"/>
+          <path d="M26 16V13a2 2 0 00-2-2H15" stroke="#f47920" stroke-width="2" fill="none"/>
+          <rect x="24" y="10" width="8" height="8" rx="2" fill="#f47920" opacity="0.6"/>
+          <path d="M28 14l-2 2m0-2l2 2" stroke="#fff" stroke-width="1.5"/>
+        </svg>
+        Valley Wide Junk Removal
+      </a>
+      <nav class="nav" id="mainNav">
+        <a href="#top" class="active">Home</a>
+        <a href="#services">Services &#9662;</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#why">Why Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#areas">Service Areas</a>
+        <a href="about.html">About Us</a>
+      </nav>
+      <div class="header-right">
+        <a href="tel:+16027245865" class="header-phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1a2332" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          (602) 724-5865
+        </a>
+        <a href="#quote" class="btn-cta">Get a Free Quote</a>
       </div>
-      <div class="service-card">
-        <div class="service-icon">&#128736;</div>
-        <h3>Appliance Hauling</h3>
-        <p>Refrigerators, washers, dryers, water heaters, dishwashers. Proper disposal and recycling of all appliances.</p>
+      <button class="mobile-toggle" onclick="document.getElementById('mainNav').classList.toggle('open')" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="container">
+      <!-- Left: Text -->
+      <div class="hero-text">
+        <h1>Fast Junk Removal Across Phoenix.</h1>
+        <p class="hero-tagline">Same-Day Pickup. Upfront Pricing.<br>Valley-Wide Service You Can Count On.</p>
+        <div class="hero-checks">
+          <div class="hero-check">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#22c55e"/><polyline points="8 12 11 15 16 9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Same-Day &amp; Next-Day Appointments
+          </div>
+          <div class="hero-check">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#22c55e"/><polyline points="8 12 11 15 16 9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Upfront, Volume-Based Pricing
+          </div>
+          <div class="hero-check">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#22c55e"/><polyline points="8 12 11 15 16 9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            We Do All the Lifting &amp; Loading
+          </div>
+          <div class="hero-check">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#22c55e"/><polyline points="8 12 11 15 16 9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Eco-Friendly Donation &amp; Recycling
+          </div>
+        </div>
+        <div class="hero-buttons">
+          <a href="#quote" class="btn btn-primary">Get Free Quote &#8594;</a>
+          <a href="tel:+16027245865" class="btn btn-outline-white">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            Call (602) 724-5865
+          </a>
+        </div>
       </div>
-      <div class="service-card">
-        <div class="service-icon">&#127793;</div>
-        <h3>Yard Waste Removal</h3>
-        <p>Tree trimmings, brush, palm fronds, dirt, rocks, and landscape debris. Clean up after your yard project.</p>
+      <!-- Center: Image -->
+      <div class="hero-image">
+        <div class="hero-image-placeholder">
+          <svg width="80" height="80" viewBox="0 0 36 36" fill="none" opacity="0.35">
+            <rect x="2" y="16" width="24" height="12" rx="3" fill="#f47920"/>
+            <rect x="4" y="11" width="10" height="5" rx="1.5" fill="#f47920" opacity="0.8"/>
+            <circle cx="9" cy="30" r="3" fill="#f47920"/>
+            <circle cx="21" cy="30" r="3" fill="#f47920"/>
+          </svg>
+          <span>Crew &amp; truck photo</span>
+        </div>
       </div>
-      <div class="service-card">
-        <div class="service-icon">&#127959;</div>
-        <h3>Construction Debris</h3>
-        <p>Drywall, lumber, concrete, tile, and renovation waste. Perfect for remodels, tearouts, and contractor cleanups.</p>
-      </div>
-      <div class="service-card">
-        <div class="service-icon">&#127968;</div>
-        <h3>Estate &amp; Garage Cleanouts</h3>
-        <p>Full cleanout services for estates, garages, storage units, and foreclosures. We sort, haul, and donate usable items.</p>
-      </div>
-      <div class="service-card">
-        <div class="service-icon">&#127970;</div>
-        <h3>Commercial Junk Removal</h3>
-        <p>Office furniture, equipment, warehouse cleanouts, and business debris. Minimal disruption to your operations.</p>
+      <!-- Right: Quote Form -->
+      <div class="quote-form-card" id="quote">
+        <h3>Get Your Free Quote</h3>
+        <p class="form-subtitle">Fast. Easy. No Obligation.</p>
+        <form action="#" method="POST" onsubmit="alert('Quote request received! We will call you within the hour.'); return false;">
+          <div class="form-group">
+            <input type="text" name="name" placeholder="Full Name" required>
+          </div>
+          <div class="form-group">
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+          </div>
+          <div class="form-group">
+            <input type="email" name="email" placeholder="Email Address">
+          </div>
+          <div class="form-group">
+            <textarea name="items" placeholder="What Needs Removed?" rows="3"></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" name="zip" placeholder="ZIP Code or City" required>
+            </div>
+            <div class="form-group">
+              <input type="date" name="date" placeholder="Preferred Date">
+            </div>
+          </div>
+          <div class="form-group">
+            <input type="text" name="message" placeholder="Message (Optional)">
+          </div>
+          <button type="submit" class="form-submit">Get My Free Quote</button>
+          <p class="form-privacy">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            Your information is secure and private.
+          </p>
+        </form>
       </div>
     </div>
   </section>
 
-  <section class="how-it-works">
-    <div class="how-inner">
-      <h2>How It Works</h2>
-      <div class="steps">
+  <!-- TRUST BAR -->
+  <section class="trust-bar">
+    <div class="container">
+      <!-- Google Rating -->
+      <div class="trust-google">
+        <div class="google-g">
+          <svg width="28" height="28" viewBox="0 0 24 24">
+            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/>
+            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+          </svg>
+        </div>
+        <div class="trust-google-info">
+          <div class="stars">
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <span class="rating">4.9</span>
+          </div>
+          <div class="count">2,500+ Google Reviews</div>
+        </div>
+      </div>
+      <!-- Trust Icons -->
+      <div class="trust-icons">
+        <div class="trust-icon-item">
+          <div class="trust-icon-circle">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#374151" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <div class="label">Same-Day Service</div>
+            <div class="sublabel">Often Available</div>
+          </div>
+        </div>
+        <div class="trust-icon-item">
+          <div class="trust-icon-circle">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#374151" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+          </div>
+          <div>
+            <div class="label">Upfront Pricing</div>
+            <div class="sublabel">You Pay by Volume</div>
+          </div>
+        </div>
+        <div class="trust-icon-item">
+          <div class="trust-icon-circle">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#374151" stroke-width="2"><path d="M4 12l1.5 1.5L9 10m-5 6l1.5 1.5L9 14m-5 6l1.5 1.5L9 18"/><path d="M12 6h8m-8 4h8m-8 4h6"/></svg>
+          </div>
+          <div>
+            <div class="label">Eco-Friendly</div>
+            <div class="sublabel">Donate &amp; Recycle</div>
+          </div>
+        </div>
+        <div class="trust-icon-item">
+          <div class="trust-icon-circle">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#374151" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <div class="label">Licensed &amp; Insured</div>
+            <div class="sublabel">For Your Protection</div>
+          </div>
+        </div>
+      </div>
+      <!-- Badges -->
+      <div class="trust-badges-right">
+        <div class="badge-pill google-guaranteed">&#10003; Google<br>Guaranteed</div>
+        <div class="badge-pill top-rated">&#9733; TOP<br>RATED</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section section-light" id="services">
+    <div class="container">
+      <h2 class="section-title">Our Junk Removal &amp; Hauling Services</h2>
+      <p class="section-subtitle">From a single item to a full property cleanout &mdash; we handle it all.</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#f47920" stroke-width="1.8"><path d="M5 12V7a2 2 0 012-2h10a2 2 0 012 2v5"/><path d="M3 12h18v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5z"/><path d="M5 19v2M19 19v2"/><path d="M8 12V9h8v3"/></svg>
+          </div>
+          <h3>Furniture Removal</h3>
+          <p>Couches, mattresses, tables, chairs, and more. We haul it all.</p>
+          <a href="services.html" class="learn-more">Learn More &#8594;</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#f47920" stroke-width="1.8"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="4" y1="10" x2="20" y2="10"/><circle cx="12" cy="15" r="2"/><circle cx="8" cy="6" r="1"/></svg>
+          </div>
+          <h3>Appliance Removal</h3>
+          <p>Refrigerators, washers, dryers, ovens, and other large appliances.</p>
+          <a href="services.html" class="learn-more">Learn More &#8594;</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#f47920" stroke-width="1.8"><path d="M12 22V8"/><path d="M5 12c0-5 7-10 7-10s7 5 7 10a7 7 0 01-14 0z"/></svg>
+          </div>
+          <h3>Yard Waste Removal</h3>
+          <p>Branches, palm fronds, dirt, plants, and other yard debris.</p>
+          <a href="services.html" class="learn-more">Learn More &#8594;</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#f47920" stroke-width="1.8"><path d="M2 20h20"/><path d="M5 20V8l7-5 7 5v12"/><rect x="9" y="12" width="6" height="8" rx="1"/></svg>
+          </div>
+          <h3>Construction Debris</h3>
+          <p>Drywall, lumber, tile, concrete, flooring &amp; job site cleanups.</p>
+          <a href="services.html" class="learn-more">Learn More &#8594;</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#f47920" stroke-width="1.8"><path d="M3 21V8l9-6 9 6v13"/><rect x="7" y="12" width="4" height="9"/><rect x="13" y="12" width="4" height="5" rx="1"/><line x1="3" y1="21" x2="21" y2="21"/></svg>
+          </div>
+          <h3>Garage / Estate Cleanouts</h3>
+          <p>Full garage cleanouts, estate cleanups, and hoarder cleanouts.</p>
+          <a href="services.html" class="learn-more">Learn More &#8594;</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#f47920" stroke-width="1.8"><rect x="2" y="6" width="20" height="12" rx="3"/><path d="M6 6V4a2 2 0 012-2h8a2 2 0 012 2v2"/><path d="M6 18v2M18 18v2"/><path d="M8 10v4M12 10v4M16 10v4"/></svg>
+          </div>
+          <h3>Hot Tub / Shed Removal</h3>
+          <p>Hot tubs, sheds, playsets, BBQs, and other bulky items removed.</p>
+          <a href="services.html" class="learn-more">Learn More &#8594;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section" id="why">
+    <div class="container">
+      <h2 class="section-title">Why Choose Valley Wide Junk Removal?</h2>
+      <p class="section-subtitle">We make junk removal easy, affordable, and eco-friendly.</p>
+      <div class="why-grid">
+        <div class="why-item">
+          <div class="why-item-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#f47920" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+          </div>
+          <h4>Upfront Pricing</h4>
+          <p>No surprises. You approve the price before we haul.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-item-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#f47920" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h4>Fast Pickup</h4>
+          <p>Same-day &amp; next-day availability.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-item-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#f47920" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h4>Friendly Crew</h4>
+          <p>Professional, courteous &amp; on time.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-item-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#f47920" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h4>We Lift Everything</h4>
+          <p>You don't lift a thing. We do all the work.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-item-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#f47920" stroke-width="2"><path d="M4 12l1.5 1.5L9 10m-5 6l1.5 1.5L9 14"/><path d="M12 6h8m-8 4h8m-8 4h6"/></svg>
+          </div>
+          <h4>Donation &amp; Recycling</h4>
+          <p>We donate usable items and recycle whenever possible.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-item-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#f47920" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h4>Licensed &amp; Insured</h4>
+          <p>Fully licensed and insured for your peace of mind.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section-light" id="pricing">
+    <div class="container">
+      <h2 class="section-title">How It Works</h2>
+      <p class="section-subtitle">Three simple steps from cluttered to clean.</p>
+      <div class="steps-row">
         <div class="step">
           <div class="step-num">1</div>
-          <h4>Call or Text</h4>
-          <p>Tell us what you need hauled. Send photos for a quick estimate or schedule a free on-site quote.</p>
+          <h4>Show Us Your Junk</h4>
+          <p>Call, text, or book online. Send a photo if you can!</p>
+        </div>
+        <div class="step-arrow">
+          <svg width="40" height="24" viewBox="0 0 40 24" fill="none"><path d="M0 12h36m0 0l-6-6m6 6l-6 6" stroke="#d1d5db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </div>
         <div class="step">
           <div class="step-num">2</div>
-          <h4>We Show Up</h4>
-          <p>Our crew arrives on time with a truck. We give you a final price before we touch anything.</p>
+          <h4>Get a Clear Quote</h4>
+          <p>We give you an upfront, no-obligation price.</p>
+        </div>
+        <div class="step-arrow">
+          <svg width="40" height="24" viewBox="0 0 40 24" fill="none"><path d="M0 12h36m0 0l-6-6m6 6l-6 6" stroke="#d1d5db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </div>
         <div class="step">
           <div class="step-num">3</div>
-          <h4>We Load &amp; Haul</h4>
-          <p>We do all the lifting, loading, and hauling. You point, we carry. Done in minutes, not hours.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">4</div>
-          <h4>Responsible Disposal</h4>
-          <p>We donate usable items, recycle what we can, and properly dispose of the rest. Eco-friendly always.</p>
+          <h4>We Haul It Away</h4>
+          <p>We do all the heavy lifting and leave it broom clean.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="cta-section">
-    <h2>Stop Staring at That Pile of Junk</h2>
-    <p>One call. Same day. We handle the heavy lifting and disposal so you don't have to.</p>
-    <a href="#quote" class="cta-btn">Schedule Your Pickup</a>
+  <!-- TESTIMONIALS -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <h2 class="section-title">What Phoenix Customers Are Saying</h2>
+      <p class="section-subtitle">Real reviews from real Valley residents.</p>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">"They showed up same day and removed an old couch, mattress, and treadmill in 20 minutes. Super fast and reasonably priced!"</p>
+          <div class="testimonial-author">Melissa R.</div>
+          <div class="testimonial-location">Scottsdale, AZ</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">"The crew was professional, friendly, and took everything from our garage. Great experience from start to finish!"</p>
+          <div class="testimonial-author">James T.</div>
+          <div class="testimonial-location">Mesa, AZ</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="#f59e0b"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">"I love that they donate and recycle. Great communication and the best junk removal service in the Valley!"</p>
+          <div class="testimonial-author">Andrea S.</div>
+          <div class="testimonial-location">Phoenix, AZ</div>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <section class="form-section" id="quote">
-    <h2>Get a Free Estimate</h2>
-    <p class="subtitle">Describe what you need hauled and we'll give you a price.</p>
-    <form action="#" method="POST" onsubmit="alert('Request received! We will call you shortly.'); return false;">
-      <div class="form-group">
-        <label for="name">Your Name</label>
-        <input type="text" id="name" name="name" placeholder="John Smith" required>
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-banner-left">
+        <div class="cta-banner-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <div>
+          <h2>Need It Gone Today?</h2>
+          <p>Same-Day &amp; Next-Day Junk Removal Available Across the Valley.</p>
+        </div>
       </div>
-      <div class="form-group">
-        <label for="phone">Phone Number</label>
-        <input type="tel" id="phone" name="phone" placeholder="(602) 555-1234" required>
-      </div>
-      <div class="form-group">
-        <label for="service">What Needs to Go?</label>
-        <select id="service" name="service">
-          <option value="furniture">Furniture</option>
-          <option value="appliances">Appliances</option>
-          <option value="yard-waste">Yard Waste</option>
-          <option value="construction">Construction Debris</option>
-          <option value="cleanout">Full Cleanout</option>
-          <option value="other">Other / Mixed Items</option>
-        </select>
-      </div>
-      <div class="form-group">
-        <label for="details">Describe the Items</label>
-        <textarea id="details" name="details" placeholder="E.g. Old couch, broken refrigerator, and a pile of yard trimmings..."></textarea>
-      </div>
-      <div class="form-group">
-        <label for="zip">ZIP Code</label>
-        <input type="text" id="zip" name="zip" placeholder="85001" required>
-      </div>
-      <button type="submit" class="form-submit">Get My Free Estimate</button>
-    </form>
+      <a href="#quote" class="btn btn-white-outline">Check Availability &#8594;</a>
+    </div>
   </section>
 
+  <!-- BEFORE/AFTER + SERVICE AREAS -->
+  <section class="section split-section" id="areas">
+    <div class="container">
+      <div>
+        <h2>See the Difference We Make</h2>
+        <div class="before-after-placeholder">
+          <div class="ba-labels">
+            <div class="ba-side">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#9ca3af" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 8h3v3H8zm5 0h3v3h-3zM8 13h3v3H8zm5 2h3v1h-3z"/></svg>
+              BEFORE
+            </div>
+            <div class="ba-divider"></div>
+            <div class="ba-side">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#9ca3af" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 17l3-4 2 2 4-5"/></svg>
+              AFTER
+            </div>
+          </div>
+        </div>
+        <p class="ba-caption">We clean up. You enjoy the space.</p>
+      </div>
+      <div>
+        <h2>Proudly Serving Phoenix Valley-Wide</h2>
+        <div class="service-areas-map">
+          <svg width="280" height="180" viewBox="0 0 280 180" fill="none">
+            <rect x="20" y="10" width="240" height="160" rx="12" fill="#dbeafe" opacity="0.5"/>
+            <circle cx="80" cy="40" r="4" fill="#f47920"/><text x="80" y="32" text-anchor="middle" fill="#374151" font-size="9" font-weight="600">Surprise</text>
+            <circle cx="100" cy="65" r="4" fill="#f47920"/><text x="100" y="57" text-anchor="middle" fill="#374151" font-size="9" font-weight="600">Glendale</text>
+            <circle cx="60" cy="100" r="4" fill="#f47920"/><text x="60" y="92" text-anchor="middle" fill="#374151" font-size="9" font-weight="600">Avondale</text>
+            <circle cx="140" cy="85" r="6" fill="#f47920"/><text x="140" y="77" text-anchor="middle" fill="#1a2332" font-size="11" font-weight="800">Phoenix</text>
+            <circle cx="200" cy="55" r="4" fill="#f47920"/><text x="200" y="47" text-anchor="middle" fill="#374151" font-size="9" font-weight="600">Scottsdale</text>
+            <circle cx="120" cy="38" r="4" fill="#f47920"/><text x="120" y="30" text-anchor="middle" fill="#374151" font-size="9" font-weight="600">Peoria</text>
+            <circle cx="200" cy="100" r="4" fill="#f47920"/><text x="200" y="92" text-anchor="middle" fill="#374151" font-size="9" font-weight="600">Mesa</text>
+            <circle cx="210" cy="135" r="4" fill="#f47920"/><text x="210" y="150" text-anchor="middle" fill="#374151" font-size="9" font-weight="600">Gilbert</text>
+            <circle cx="170" cy="135" r="4" fill="#f47920"/><text x="170" y="150" text-anchor="middle" fill="#374151" font-size="9" font-weight="600">Chandler</text>
+            <circle cx="140" cy="110" r="4" fill="#f47920"/><text x="140" y="125" text-anchor="middle" fill="#374151" font-size="9" font-weight="600">Tempe</text>
+          </svg>
+        </div>
+        <ul class="areas-list">
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#22c55e"/><polyline points="8 12 11 15 16 9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Phoenix</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#22c55e"/><polyline points="8 12 11 15 16 9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Scottsdale</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#22c55e"/><polyline points="8 12 11 15 16 9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Tempe</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#22c55e"/><polyline points="8 12 11 15 16 9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Mesa</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#22c55e"/><polyline points="8 12 11 15 16 9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Chandler</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#22c55e"/><polyline points="8 12 11 15 16 9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Glendale</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#22c55e"/><polyline points="8 12 11 15 16 9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Peoria</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#22c55e"/><polyline points="8 12 11 15 16 9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Surprise</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#22c55e"/><polyline points="8 12 11 15 16 9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Gilbert</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#22c55e"/><polyline points="8 12 11 15 16 9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Avondale</li>
+        </ul>
+        <p class="areas-more">...and all surrounding communities!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-light" id="faq">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-subtitle">Got questions? We've got answers.</p>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+            Do you offer same-day pickup?
+            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner">Yes! We offer same-day and next-day pickup in most areas across the Phoenix Valley. Call us or book online and we'll do our best to get there when you need us.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+            Do you recycle or donate usable items?
+            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner">Absolutely. We partner with local charities and recycling centers to donate usable items and recycle materials whenever possible. Landfill is always our last resort.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+            What items can't you take?
+            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner">We can't take hazardous materials like paint, chemicals, asbestos, or biohazard waste. If you're unsure about an item, just give us a call and we'll let you know.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+            Do I need to move items to the curb?
+            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner">Nope! Just point to what needs to go and we'll handle everything &mdash; from inside the house, garage, backyard, or wherever it is. You don't lift a finger.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+            How is pricing determined?
+            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner">Pricing is based on the volume of junk in our truck. We give you an upfront, all-inclusive price before we start. No hidden fees, no surprises. Labor, loading, and disposal are all included.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+            Are you licensed and insured?
+            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner">Yes, we are fully licensed and insured for your protection. You can rest easy knowing your property and our crew are covered.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
   <footer class="footer">
-    <p>Phoenix Junk Haulers &mdash; Serving Phoenix, Scottsdale, Tempe, Mesa, Chandler &amp; Gilbert</p>
-    <p style="margin-top: 6px;">Licensed &amp; Insured | <a href="tel:+16025551234">(602) 555-1234</a></p>
-    <p style="margin-top: 12px;">&copy; 2026 Phoenix Junk Haulers. All rights reserved.</p>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none">
+              <rect x="2" y="16" width="24" height="12" rx="3" fill="#f47920"/>
+              <rect x="4" y="11" width="10" height="5" rx="1.5" fill="#f47920" opacity="0.8"/>
+              <circle cx="9" cy="30" r="3" fill="#f47920"/>
+              <circle cx="21" cy="30" r="3" fill="#f47920"/>
+            </svg>
+            Valley Wide Junk Removal
+          </div>
+          <p>Fast, friendly junk removal and hauling across the Phoenix Valley. Licensed, insured, and eco-friendly.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+            <a href="#" aria-label="Google"><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="#fff" stroke="none"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Furniture Removal</a></li>
+            <li><a href="services.html">Appliance Removal</a></li>
+            <li><a href="services.html">Yard Waste Removal</a></li>
+            <li><a href="services.html">Construction Debris</a></li>
+            <li><a href="services.html">Garage / Estate Cleanouts</a></li>
+            <li><a href="services.html">Hot Tub / Shed Removal</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="#why">Why Choose Us</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#areas">Service Areas</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#quote">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Service Areas</h4>
+          <p style="font-weight:600; color:#fff; margin-bottom:10px;">Phoenix Valley-Wide</p>
+          <ul>
+            <li><a href="#">Phoenix</a></li>
+            <li><a href="#">Scottsdale</a></li>
+            <li><a href="#">Tempe</a></li>
+            <li><a href="#">Mesa</a></li>
+            <li><a href="#">Chandler</a></li>
+            <li><a href="#">Glendale</a></li>
+            <li><a href="#">Peoria</a></li>
+            <li><a href="#">Surprise</a></li>
+            <li><a href="#">Gilbert</a></li>
+            <li><a href="#">Avondale &amp; Surrounding Areas</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Ready to Get Rid of Your Junk?</h4>
+          <p>Call or text for a free quote!</p>
+          <a href="tel:+16027245865" class="footer-phone">(602) 724-5865</a>
+          <a href="#quote" class="footer-cta">Get a Free Quote &#8594;</a>
+          <div class="footer-detail">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            info@valleywidejunk.com
+          </div>
+          <div class="footer-detail">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            7 Days a Week | 7AM - 7PM
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2024 Valley Wide Junk Removal. All Rights Reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
   </footer>
 </body>
 </html>
