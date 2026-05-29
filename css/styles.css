@@ -159,8 +159,9 @@ img { max-width: 100%; display: block; }
 
 /* ===== HERO ===== */
 .hero {
-  background: #f8f9fa;
+  background: linear-gradient(rgba(26,35,50,0.55), rgba(26,35,50,0.6)), url('../images/hero-bg.png') center/cover no-repeat;
   padding: 48px 0 56px;
+  color: #fff;
 }
 .hero .container {
   display: grid;
@@ -171,9 +172,10 @@ img { max-width: 100%; display: block; }
 .hero-text h1 {
   font-size: 2.4rem;
   font-weight: 900;
-  color: #1a2332;
+  color: #fff;
   line-height: 1.15;
   margin-bottom: 8px;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.3);
 }
 .hero-text .hero-tagline {
   font-size: 1.05rem;
@@ -193,7 +195,7 @@ img { max-width: 100%; display: block; }
   align-items: center;
   gap: 10px;
   font-size: 0.92rem;
-  color: #374151;
+  color: rgba(255,255,255,0.95);
   font-weight: 500;
 }
 .hero-check svg { flex-shrink: 0; }
