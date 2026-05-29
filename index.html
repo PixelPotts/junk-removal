@@ -30,16 +30,8 @@
   <header class="header">
     <div class="container">
       <a href="index.html" class="logo">
-        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
-          <rect x="2" y="16" width="24" height="12" rx="3" fill="#f47920"/>
-          <rect x="4" y="11" width="10" height="5" rx="1.5" fill="#f47920" opacity="0.8"/>
-          <circle cx="9" cy="30" r="3" fill="#f47920"/>
-          <circle cx="21" cy="30" r="3" fill="#f47920"/>
-          <path d="M26 16V13a2 2 0 00-2-2H15" stroke="#f47920" stroke-width="2" fill="none"/>
-          <rect x="24" y="10" width="8" height="8" rx="2" fill="#f47920" opacity="0.6"/>
-          <path d="M28 14l-2 2m0-2l2 2" stroke="#fff" stroke-width="1.5"/>
-        </svg>
-        <span class="logo-text">Valley Wide Junk Removal</span>
+        <img src="images/logo-full.png" alt="Valley Wide Junk Removal" class="logo-full">
+        <img src="images/logo-icon.png" alt="Valley Wide Junk Removal" class="logo-mobile">
       </a>
       <nav class="nav" id="mainNav">
         <a href="#top" class="active">Home</a>
@@ -606,24 +598,6 @@
     </div>
   </footer>
   <script>
-    function fitLogoText() {
-      var el = document.querySelector('.logo-text');
-      if (!el) return;
-      var header = document.querySelector('.header .container');
-      var steps = [
-        'Valley Wide Junk Removal',
-        'Valley Wide Removal',
-        'Valley Removal'
-      ];
-
-      for (var i = 0; i < steps.length; i++) {
-        el.textContent = steps[i];
-        if (header.scrollWidth <= header.clientWidth) return;
-      }
-    }
-
-    fitLogoText();
-    window.addEventListener('resize', fitLogoText);
   </script>
 </body>
 </html>
