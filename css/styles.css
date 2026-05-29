@@ -159,7 +159,7 @@ img { max-width: 100%; display: block; }
 
 /* ===== HERO ===== */
 .hero {
-  background: linear-gradient(rgba(26,35,50,0.55), rgba(26,35,50,0.6)), url('../images/hero-bg.png') center/cover no-repeat;
+  background: linear-gradient(rgba(26,35,50,0.25), rgba(26,35,50,0.35)), url('../images/hero-bg.png') center/cover no-repeat;
   padding: 48px 0 56px;
   color: #fff;
 }
