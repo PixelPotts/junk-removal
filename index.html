@@ -609,19 +609,16 @@
     function fitLogoText() {
       var el = document.querySelector('.logo-text');
       if (!el) return;
-      var logo = el.closest('.logo');
-      var words = ['Valley', 'Wide', 'Junk', 'Removal'];
-      // Start full, remove middle words one at a time until "Valley Removal"
-      var removable = [2, 1]; // indices to drop: "Junk" first, then "Wide"
-      var dropped = 0;
+      var header = document.querySelector('.header .container');
+      var steps = [
+        'Valley Wide Junk Removal',
+        'Valley Wide Removal',
+        'Valley Removal'
+      ];
 
-      el.textContent = words.join(' ');
-
-      for (var i = 0; i < removable.length; i++) {
-        if (logo.scrollWidth <= logo.clientWidth) break;
-        words.splice(removable[i] - dropped, 1);
-        dropped++;
-        el.textContent = words.join(' ');
+      for (var i = 0; i < steps.length; i++) {
+        el.textContent = steps[i];
+        if (header.scrollWidth <= header.clientWidth) return;
       }
     }
 
