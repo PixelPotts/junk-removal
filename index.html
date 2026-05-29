@@ -39,7 +39,7 @@
           <rect x="24" y="10" width="8" height="8" rx="2" fill="#f47920" opacity="0.6"/>
           <path d="M28 14l-2 2m0-2l2 2" stroke="#fff" stroke-width="1.5"/>
         </svg>
-        Valley Wide Junk Removal
+        <span class="logo-text">Valley Wide Junk Removal</span>
       </a>
       <nav class="nav" id="mainNav">
         <a href="#top" class="active">Home</a>
@@ -605,5 +605,28 @@
       </div>
     </div>
   </footer>
+  <script>
+    function fitLogoText() {
+      var el = document.querySelector('.logo-text');
+      if (!el) return;
+      var logo = el.closest('.logo');
+      var words = ['Valley', 'Wide', 'Junk', 'Removal'];
+      // Start full, remove middle words one at a time until "Valley Removal"
+      var removable = [2, 1]; // indices to drop: "Junk" first, then "Wide"
+      var dropped = 0;
+
+      el.textContent = words.join(' ');
+
+      for (var i = 0; i < removable.length; i++) {
+        if (logo.scrollWidth <= logo.clientWidth) break;
+        words.splice(removable[i] - dropped, 1);
+        dropped++;
+        el.textContent = words.join(' ');
+      }
+    }
+
+    fitLogoText();
+    window.addEventListener('resize', fitLogoText);
+  </script>
 </body>
 </html>
