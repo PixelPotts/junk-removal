@@ -70,7 +70,7 @@ img { max-width: 100%; display: block; }
   flex-shrink: 0;
 }
 .logo-full { height: 48px; width: auto; }
-.logo-mobile { height: 40px; width: auto; display: none; }
+.logo-mobile { height: 64px; width: auto; display: none; }
 
 .nav { display: flex; align-items: center; gap: 28px; }
 .nav a {
@@ -846,6 +846,7 @@ img { max-width: 100%; display: block; }
 /* ── Mobile (default, < 768px) ── */
 .logo-full { display: none; }
 .logo-mobile { display: block; }
+.header .container { height: 80px; }
 .top-bar-items { display: none; }
 .top-bar .container { justify-content: center; }
 .nav { display: none; }
@@ -854,7 +855,7 @@ img { max-width: 100%; display: block; }
   display: flex;
   flex-direction: column;
   position: absolute;
-  top: 72px;
+  top: 80px;
   left: 0;
   right: 0;
   background: #fff;
