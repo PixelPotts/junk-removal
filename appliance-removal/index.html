@@ -29,7 +29,9 @@
     .lp-call:hover{background:#e07a20}
     .svc-feature{padding:60px 0}
     .svc-feature .container{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-    .svc-photo{width:100%;aspect-ratio:4/3;border-radius:12px;object-fit:cover;display:block}
+    .svc-photo-wrap{position:relative;border-radius:12px;overflow:hidden;line-height:0}
+    .svc-photo-wrap::after{content:'';position:absolute;inset:0;box-shadow:inset 0 0 70px 28px rgba(255,255,255,0.88);pointer-events:none;border-radius:12px}
+    .svc-photo{width:100%;display:block;object-fit:cover}
     .svc-feature h2{font-size:1.7rem;font-weight:800;color:#1a2332;margin-bottom:14px}
     .svc-feature p{color:#6b7280;line-height:1.7;margin-bottom:18px}
     .svc-items{list-style:none;padding:0;margin-bottom:26px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
@@ -185,13 +187,15 @@
   <!-- SERVICE FEATURE -->
   <section class="svc-feature">
     <div class="container">
-      <img
-        src="https://source.unsplash.com/800x600/?refrigerator,appliance+removal"
-        loading="lazy"
-        alt="Appliance removal Phoenix AZ"
-        class="svc-photo"
-        width="800" height="600"
-      >
+      <div class="svc-photo-wrap">
+        <img
+          src="../images/appliances-hero.png"
+          loading="lazy"
+          alt="Appliance removal Phoenix AZ"
+          class="svc-photo"
+          width="800" height="600"
+        >
+      </div>
       <div>
         <h2>Heavy Appliances Gone — Today</h2>
         <p>Appliances are heavy, awkward, and can't just go in the trash. Our crew safely disconnects, hauls, and disposes of all major household appliances — freon handling included where required.</p>
