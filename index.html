@@ -8,6 +8,25 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .service-card { position: relative; overflow: hidden; }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      opacity: 0.10;
+      z-index: 0;
+    }
+    .service-card > * { position: relative; z-index: 1; }
+    .services-grid .service-card:nth-child(1)::before { background-image: url('images/furniture-hero.png'); }
+    .services-grid .service-card:nth-child(2)::before { background-image: url('images/appliances-hero.png'); }
+    .services-grid .service-card:nth-child(3)::before { background-image: url('images/furniture-yard-waste.png'); }
+    .services-grid .service-card:nth-child(4)::before { background-image: url('images/construction-hero.png'); }
+    .services-grid .service-card:nth-child(5)::before { background-image: url('images/estate.png'); }
+    .services-grid .service-card:nth-child(6)::before { background-image: url('images/hot-tub-shed.png'); }
+  </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16570409917"></script>
   <script>
