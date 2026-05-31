@@ -25,6 +25,9 @@
     .svc-detail.reverse { direction: rtl; }
     .svc-detail.reverse > * { direction: ltr; }
     .svc-img { width: 100%; aspect-ratio: 4/3; background: #f8f9fa; border-radius: 12px; display: flex; align-items: center; justify-content: center; border: 2px dashed #e5e7eb; }
+    .svc-img.has-photo { border: none; overflow: hidden; position: relative; display: block; line-height: 0; }
+    .svc-img.has-photo::after { content: ''; position: absolute; inset: 0; box-shadow: inset 0 0 70px 28px rgba(255,255,255,0.88); pointer-events: none; border-radius: 12px; }
+    .svc-img.has-photo img { width: 100%; display: block; object-fit: cover; }
     .svc-content h2 { font-size: 1.6rem; font-weight: 800; color: #1a2332; margin-bottom: 12px; }
     .svc-content p { color: #6b7280; line-height: 1.7; margin-bottom: 16px; }
     .svc-content ul { margin-bottom: 24px; }
@@ -96,7 +99,7 @@
   <section class="section">
     <div class="container">
       <div class="svc-detail">
-        <div class="svc-img"><img src="images/appliances-hero.png" alt="Furniture removal items" style="width:100%;height:100%;object-fit:cover;border-radius:8px;"></div>
+        <div class="svc-img has-photo"><img src="images/appliances-hero.png" alt="Furniture removal items"></div>
         <div class="svc-content">
           <h2>Furniture Removal</h2>
           <p>Old couches, broken recliners, heavy dressers, mattresses, desks, tables &mdash; we haul furniture of every shape and size. No need to wrestle it to the curb.</p>
