@@ -174,10 +174,11 @@ img { max-width: 100%; display: block; }
 }
 .hero-text .hero-tagline {
   font-size: 1.05rem;
-  color: #ff8c2a;
+  color: #ffffff;
   font-weight: 700;
   margin-bottom: 24px;
   line-height: 1.5;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.6);
 }
 .hero-checks {
   display: flex;
