@@ -355,7 +355,7 @@ function handleQuoteSubmit(e, form) {
   var orig = btn.textContent;
   btn.disabled = true;
   btn.textContent = 'Sending…';
-  fetch('https://formsubmit.co/ajax/pottspotts@gmail.com', {
+  fetch('/api/quote', {
     method: 'POST',
     headers: { 'Accept': 'application/json' },
     body: new FormData(form)
