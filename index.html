@@ -151,6 +151,16 @@
   </footer>
 
   <script>
+  document.addEventListener('click', function(e) {
+    var a = e.target.closest('a[href^="tel:"]');
+    if (!a) return;
+    gtag('event', 'conversion', {
+      'send_to': 'AW-16570409917/sl2vCM_D-7YcEL3Hsd09',
+      'value': 1.0,
+      'currency': 'USD'
+    });
+  });
+
   function handleQuoteSubmit(e, form) {
     e.preventDefault();
     var btn = form.querySelector('[type="submit"]');
