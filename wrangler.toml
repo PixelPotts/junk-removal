@@ -1,0 +1,5 @@
+name = "phxjunk-org"
+pages_build_output_dir = "."
+
+[[send_email]]
+name = "SEND_EMAIL"
