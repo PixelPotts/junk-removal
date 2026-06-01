@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hot Tub & Shed Removal Phoenix AZ | Fast Demolition & Haul | Valley Wide</title>
   <meta name="description" content="Hot tub & shed removal in Phoenix AZ. We disassemble and haul away hot tubs, sheds, playsets & more. Same-day quotes. Call (602) 724-5865.">
-  <link rel="canonical" href="https://valleywidejunk.com/hot-tub-shed-removal">
+  <link rel="canonical" href="https://phxjunk.org/hot-tub-shed-removal">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16570409917"></script>
   <script>
@@ -72,12 +72,16 @@
       <div class="quote-form-card" id="quote">
         <h3>Get Your Free Quote</h3>
         <p class="form-subtitle">Fast. Easy. No Obligation.</p>
-        <form action="#" method="POST" onsubmit="alert('Quote request received! We will call you within the hour.'); return false;">
+        <form action="#" method="POST" onsubmit="handleQuoteSubmit(event, this)">
           <div class="form-group"><input type="text" name="name" placeholder="Full Name" required></div>
           <div class="form-group"><input type="tel" name="phone" placeholder="Phone Number" required></div>
           <div class="form-group"><input type="email" name="email" placeholder="Email Address"></div>
           <div class="form-group"><textarea name="items" placeholder="What needs removed? (hot tub, shed, pool...)" rows="3"></textarea></div>
           <div class="form-row"><div class="form-group"><input type="text" name="zip" placeholder="ZIP Code or City" required></div><div class="form-group"><input type="date" name="date"></div></div>
+                    <input type="hidden" name="_subject" value="New Quote Request – Valley Wide Junk Removal">
+          <input type="hidden" name="_cc" value="3192066405@vtext.com">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
           <button type="submit" class="form-submit">Get My Free Quote</button>
           <p class="form-privacy"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg> Your information is secure and private.</p>
         </form>
@@ -164,5 +168,30 @@
     <div class="footer-bottom"><span>&copy; 2024 Valley Wide Junk Removal. All Rights Reserved.</span><div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div></div>
   </div></footer>
 
+<script>
+function handleQuoteSubmit(e, form) {
+  e.preventDefault();
+  var btn = form.querySelector('[type="submit"]');
+  var orig = btn.textContent;
+  btn.disabled = true;
+  btn.textContent = 'Sending…';
+  fetch('https://formsubmit.co/ajax/pottspotts@gmail.com', {
+    method: 'POST',
+    headers: { 'Accept': 'application/json' },
+    body: new FormData(form)
+  })
+  .then(function(r){ return r.json(); })
+  .then(function(d){
+    if (d.success === 'true' || d.success === true) {
+      form.innerHTML = '<div style="text-align:center;padding:24px 0"><svg width="48" height="48" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#22c55e"/><polyline points="8 12 11 15 16 9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3 style="color:#1a2332;margin:12px 0 6px">Got it!</h3><p style="color:#6b7280">We\'ll call you within the hour.</p></div>';
+    } else { throw new Error('not ok'); }
+  })
+  .catch(function(){
+    btn.disabled = false;
+    btn.textContent = orig;
+    alert('Something went wrong. Please call us at (602) 724-5865.');
+  });
+}
+</script>
 </body>
 </html>
