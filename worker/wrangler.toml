@@ -1,0 +1,10 @@
+name = "phxjunk-quote"
+main = "index.js"
+compatibility_date = "2024-09-23"
+
+[[send_email]]
+name = "SEND_EMAIL"
+
+[[routes]]
+pattern = "phxjunk.org/api/quote"
+zone_name = "phxjunk.org"
